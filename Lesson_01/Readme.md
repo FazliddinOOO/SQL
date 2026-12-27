@@ -13,3 +13,5 @@ In this homework assignment, we practiced setting up a PostgreSQL database, crea
 
 ![alt text](image.png)
 <img width="1142" height="758" alt="image" src="https://github.com/user-attachments/assets/041b52d9-2057-415e-95c3-3f3f010ede12" />
+<img width="2278" height="1096" alt="image" src="https://github.com/user-attachments/assets/4193ea54-6d99-45e9-afb2-cd1f96097fbb" />
+
