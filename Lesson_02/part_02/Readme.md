@@ -17,6 +17,15 @@
 <img width="990" height="834" alt="image" src="https://github.com/user-attachments/assets/ba40d537-5006-4e05-90a0-5d0a66b431cd" />
 <img width="1380" height="1062" alt="image" src="https://github.com/user-attachments/assets/b05a551a-719b-4984-bf59-94e263adef42" />
 
+## Qiyinroq — so'rovlarni birlashtirib ishlatish
+<img width="1336" height="1208" alt="image" src="https://github.com/user-attachments/assets/9c8c011f-546b-4582-aab2-03563a4d310c" />
+<img width="1524" height="702" alt="image" src="https://github.com/user-attachments/assets/8413fc5b-90ff-4602-904e-34155f04c0b8" />
+<img width="1270" height="1108" alt="image" src="https://github.com/user-attachments/assets/cef5fd39-d808-42fe-9fa6-a9217162a362" />
+<img width="964" height="712" alt="image" src="https://github.com/user-attachments/assets/71889e90-3ff8-45aa-aed2-7664fe351409" />
+<img width="1146" height="986" alt="image" src="https://github.com/user-attachments/assets/adee3de8-f601-4206-8154-46b68978f7a1" />
+
+
+
 
 
 
