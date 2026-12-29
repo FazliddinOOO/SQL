@@ -1,0 +1,16 @@
+## Easy — operatorlar va agregatlar (1-10)
+<img width="2030" height="1222" alt="image" src="https://github.com/user-attachments/assets/bf0efc96-87cc-4f80-9904-db41631e7a62" />
+<img width="2170" height="1096" alt="image" src="https://github.com/user-attachments/assets/9ba37d5d-21d8-486f-b5b7-88233a5c361d" />
+<img width="2174" height="1200" alt="image" src="https://github.com/user-attachments/assets/ec47e48d-dc59-4919-8eb4-520f66af315b" />
+<img width="2270" height="630" alt="image" src="https://github.com/user-attachments/assets/1f7b0997-0f7f-4a08-b6b2-eef2bd4b7feb" />
+<img width="2132" height="1348" alt="image" src="https://github.com/user-attachments/assets/0d310f0f-8ab2-4640-887e-5befd02be128" />
+<img width="2134" height="1258" alt="image" src="https://github.com/user-attachments/assets/fb65f9af-2697-45f0-a368-18911d37e5fe" />
+<img width="1788" height="504" alt="image" src="https://github.com/user-attachments/assets/a35f5f6e-698c-44dc-b1af-435a56422aab" />
+<img width="1126" height="490" alt="image" src="https://github.com/user-attachments/assets/d7e818be-a076-40d1-9855-e8e716c8ed1d" />
+<img width="900" height="540" alt="image" src="https://github.com/user-attachments/assets/617cbecb-6c03-42e6-9d92-9fdc52ef4aa8" />
+<img width="1122" height="508" alt="image" src="https://github.com/user-attachments/assets/e07c1e22-4709-4896-811d-2115fb30d949" />
+
+
+
+
+
