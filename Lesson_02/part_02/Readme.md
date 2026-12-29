@@ -10,6 +10,17 @@
 <img width="900" height="540" alt="image" src="https://github.com/user-attachments/assets/617cbecb-6c03-42e6-9d92-9fdc52ef4aa8" />
 <img width="1122" height="508" alt="image" src="https://github.com/user-attachments/assets/e07c1e22-4709-4896-811d-2115fb30d949" />
 
+## Medium — inkor, katta-kichik harf va sana
+<img width="2200" height="1202" alt="image" src="https://github.com/user-attachments/assets/27be11a0-78ad-43d1-aab4-12eb47c611d1" />
+<img width="2076" height="1386" alt="image" src="https://github.com/user-attachments/assets/713fbac0-8ad9-450c-91d7-5a2580885d11" />
+<img width="1544" height="1192" alt="image" src="https://github.com/user-attachments/assets/bcca302e-4ce5-44e3-b19f-87303b6fdc27" />
+<img width="990" height="834" alt="image" src="https://github.com/user-attachments/assets/ba40d537-5006-4e05-90a0-5d0a66b431cd" />
+<img width="1380" height="1062" alt="image" src="https://github.com/user-attachments/assets/b05a551a-719b-4984-bf59-94e263adef42" />
+
+
+
+
+
 
 
 
